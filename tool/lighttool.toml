@@ -1,0 +1,9 @@
+[tool]
+id = "com.darley.threewaychess"
+label = "Three-Way Chess"
+versionCode = 1
+versionName = "1.0.0"
+permissions = []
+capabilities = []
+serverPackage = "com.lightos"
+orientation = "portrait"
